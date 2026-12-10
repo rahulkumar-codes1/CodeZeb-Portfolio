@@ -1,0 +1,79 @@
+{
+  "brand": {
+    "name": "CodeZeb",
+    "tagline": "Engineering Smart Web & Intelligent AI-Powered Innovations",
+    "developer": "Rahul Kumar",
+    "role": "Full Stack Developer & AI Enthusiast"
+  },
+  "internship": {
+    "organization": "Cognifyz Technologies",
+    "role": "Full Stack Development Internship",
+    "status": "5 Tasks Completed · Source on GitHub",
+    "repositoryUrl": "https://github.com/rahulkumar-codes1/Cognifyz-full-stack-internship",
+    "summary": "Five hands-on full-stack web development tasks completed during the Cognifyz Technologies internship—covering responsive UI design, client and server-side validation, SQLite database persistence, EJS templating, and RESTful CRUD APIs."
+  },
+  "projects": [
+    {
+      "id": "task-1",
+      "taskNumber": "01",
+      "title": "Student Registration System",
+      "description": "Full-stack student registration web application built with Express.js and SQLite (better-sqlite3). Features server-side validation for name, email, 10-digit phone number, and course selection, persistent database storage, and dynamic EJS confirmation views.",
+      "technologies": ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "EJS", "SQLite"],
+      "liveDemoUrl": "",
+      "githubUrl": "https://github.com/rahulkumar-codes1/Cognifyz-full-stack-internship/tree/main/Task-1",
+      "isPlaceholder": false
+    },
+    {
+      "id": "task-2",
+      "taskNumber": "02",
+      "title": "Server-Validated Registration App",
+      "description": "Student registration application served via Express.js with backend validation rules for required fields, email formatting, and 10-digit phone numbers, returning styled confirmation responses upon successful submission.",
+      "technologies": ["HTML", "CSS", "JavaScript", "Node.js", "Express.js"],
+      "liveDemoUrl": "",
+      "githubUrl": "https://github.com/rahulkumar-codes1/Cognifyz-full-stack-internship/tree/main/Task-2",
+      "isPlaceholder": false
+    },
+    {
+      "id": "task-3",
+      "taskNumber": "03",
+      "title": "Desktop Responsive Form",
+      "description": "Responsive student registration interface styled with custom CSS and delivered by an Express.js server, structured with clean form groups, course selection controls, and adaptive desktop and mobile layouts.",
+      "technologies": ["HTML", "CSS", "JavaScript", "Node.js", "Express.js"],
+      "liveDemoUrl": "",
+      "githubUrl": "https://github.com/rahulkumar-codes1/Cognifyz-full-stack-internship/tree/main/Task-3",
+      "isPlaceholder": false
+    },
+    {
+      "id": "task-4",
+      "taskNumber": "04",
+      "title": "Registration Form with Validation",
+      "description": "Interactive registration workflow implementing client-side JavaScript validation (minimum name length, email pattern, 10-digit phone check, and course selection) with clear inline error feedback and success confirmation states.",
+      "technologies": ["HTML", "CSS", "JavaScript", "Node.js", "Express.js"],
+      "liveDemoUrl": "",
+      "githubUrl": "https://github.com/rahulkumar-codes1/Cognifyz-full-stack-internship/tree/main/Task-4",
+      "isPlaceholder": false
+    },
+    {
+      "id": "task-5",
+      "taskNumber": "05",
+      "title": "Student Management System",
+      "description": "Full-stack Student Management System powered by an Express.js REST API (/api/students) supporting complete CRUD operations to add, view, update, and delete student records from a clean web interface.",
+      "technologies": ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "REST API"],
+      "liveDemoUrl": "",
+      "githubUrl": "https://github.com/rahulkumar-codes1/Cognifyz-full-stack-internship/tree/main/Task-5",
+      "isPlaceholder": false
+    }
+  ],
+  "socialLinks": {
+    "github": {
+      "label": "GitHub",
+      "url": "https://github.com/rahulkumar-codes1",
+      "displayText": "github.com/rahulkumar-codes1"
+    },
+    "linkedin": {
+      "label": "LinkedIn",
+      "url": "",
+      "placeholderText": "Not configured yet (add your LinkedIn URL in data/portfolio.json)"
+    }
+  }
+}

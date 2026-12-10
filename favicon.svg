@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="czGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#090B14" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="url(#czGrad)" stroke-opacity="0.45" stroke-width="1.5" />
+  <path d="M24 21L13 32L24 43" stroke="url(#czGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 21L51 32L40 43" stroke="url(#czGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M35.5 17L28.5 47" stroke="#E2E8F0" stroke-width="3.5" stroke-linecap="round" />
+</svg>
