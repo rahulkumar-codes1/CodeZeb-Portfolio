@@ -71,9 +71,9 @@
       "displayText": "github.com/rahulkumar-codes1"
     },
     "linkedin": {
-      "label": "LinkedIn",
-      "url": "",
-      "placeholderText": "Not configured yet (add your LinkedIn URL in data/portfolio.json)"
-    }
+  "label": "LinkedIn",
+  "url": "https://www.linkedin.com/in/rahul-kumar-4b7148370",
+  "displayText": "linkedin.com/in/rahul-kumar-4b7148370"
+}
   }
 }
