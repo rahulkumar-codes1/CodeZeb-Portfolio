@@ -2,11 +2,10 @@ const path = require('path');
 const fs = require('fs');
 const express = require('express');
 
-const app = express();const
+const app = express();
 const PORT = Number(process.env.PORT) || 3000;
- PUBLIC_DIR = path.join(__dirname, 'public');
+const PUBLIC_DIR = path.join(__dirname, 'public');
 const PORTFOLIO_DATA_PATH = path.join(__dirname, 'data', 'portfolio.json');
-
 // Trust reverse proxy headers in hosted environments (e.g. Render)
 app.set('trust proxy', 1);
 
@@ -152,3 +151,4 @@ if (require.main === module) {
 }
 
 module.exports = app;
+
