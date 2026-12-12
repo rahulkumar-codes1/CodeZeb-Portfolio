@@ -2,9 +2,9 @@ const path = require('path');
 const fs = require('fs');
 const express = require('express');
 
-const app = express();
+const app = express();const
 const PORT = Number(process.env.PORT) || 3000;
-const PUBLIC_DIR = path.join(__dirname, 'public');
+ PUBLIC_DIR = path.join(__dirname, 'public');
 const PORTFOLIO_DATA_PATH = path.join(__dirname, 'data', 'portfolio.json');
 
 // Trust reverse proxy headers in hosted environments (e.g. Render)
