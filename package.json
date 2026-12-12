@@ -1,26 +1,26 @@
 {
-  "name": "codezeb-portfolio",
-  "version": "1.0.0",
-  "description": "CodeZeb — Developer Portfolio for Rahul Kumar (Full Stack Developer & AI Enthusiast)",
-  "main": "server.js",
-  "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js"
-  },
-  "keywords": [
-    "portfolio",
-    "codezeb",
-    "full-stack",
-    "express",
-    "nodejs",
-    "ai"
-  ],
-  "author": "Rahul Kumar",
-  "license": "MIT",
-  "engines": {
-    "node": ">=18.0.0"
-  },
-  "dependencies": {
-    "express": "^4.21.2"
-  }
+"name": "codezeb-portfolio",
+"version": "1.0.0",
+"description": "CodeZeb — Developer Portfolio for Rahul Kumar (Full Stack Developer & AI Enthusiast)",
+"main": "server.js",
+"scripts": {
+"start": "node server.js",
+"dev": "node --watch server.js"
+},
+"keywords": [
+"portfolio",
+"codezeb",
+"full-stack",
+"express",
+"nodejs",
+"ai"
+],
+"author": "Rahul Kumar",
+"license": "MIT",
+"engines": {
+"node": ">=18.0.0"
+},
+"dependencies": {
+"express": "4.21.2"
+}
 }
